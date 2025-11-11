@@ -1,0 +1,47 @@
+[
+  {
+    "id": "r1",
+    "providerId": "1",
+    "customerId": "c1",
+    "customerName": "Anita Desai",
+    "rating": 5,
+    "comment": "Excellent service! Rajesh fixed all the electrical issues in my home quickly and professionally. Highly recommended!",
+    "date": "2024-10-15T14:30:00.000Z"
+  },
+  {
+    "id": "r2",
+    "providerId": "1",
+    "customerId": "c2",
+    "customerName": "Karthik Rao",
+    "rating": 4,
+    "comment": "Good work and reasonable pricing. Arrived on time and completed the job efficiently.",
+    "date": "2024-10-20T10:15:00.000Z"
+  },
+  {
+    "id": "r3",
+    "providerId": "2",
+    "customerId": "c3",
+    "customerName": "Meera Krishnan",
+    "rating": 5,
+    "comment": "Priya is very professional and solved my plumbing issue quickly. Will definitely call her again!",
+    "date": "2024-10-18T16:45:00.000Z"
+  },
+  {
+    "id": "r4",
+    "providerId": "3",
+    "customerId": "c4",
+    "customerName": "Ramesh Kumar",
+    "rating": 5,
+    "comment": "Outstanding craftsmanship! Suresh made beautiful custom furniture for my home. Worth every rupee!",
+    "date": "2024-10-12T11:20:00.000Z"
+  },
+  {
+    "id": "r5",
+    "providerId": "4",
+    "customerId": "c5",
+    "customerName": "Sneha Reddy",
+    "rating": 4,
+    "comment": "Amit did a great job servicing my car. Honest and transparent about the work needed.",
+    "date": "2024-10-22T09:30:00.000Z"
+  }
+]
